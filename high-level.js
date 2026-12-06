@@ -162,7 +162,6 @@
 
 
 
-
 const fs = require('fs')
 
 const CREDENTIALS_FILE_PATH = process.env.CREDENTIALS_FILE_PATH || '.credentials'
